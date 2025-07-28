@@ -1,0 +1,9 @@
+# How It Works
+
+1. Sensors monitor alcohol level, helmet status, and detect crashes.
+2. If alcohol is detected, the ESP32 disables the vehicle ignition.
+3. If a crash is detected:
+   - The GPS module gets location data.
+   - The ESP32 sends location to the mobile app via Bluetooth.
+   - The mobile app finds the nearest hospital and returns the number.
+   - The SIM800L GSM module automatically calls the hospital and optionally sends an SMS alert to a family member.
