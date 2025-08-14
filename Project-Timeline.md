@@ -1,5 +1,3 @@
-# Project Timeline
-
 ## Weeks 1–2: Planning and Hardware Preparation ✅ (Completed)
 
 * Requirement analysis and literature review to understand existing solutions and finalize system objectives.
