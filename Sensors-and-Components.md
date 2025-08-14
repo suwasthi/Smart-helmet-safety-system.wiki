@@ -1,4 +1,4 @@
-## Sensors and Components i select for this project
+### Sensors and Components i select for this project
 
 | Component             | Purpose                                       |
 |----------------------|-----------------------------------------------|
@@ -11,7 +11,7 @@
 | SIM800L GSM Module    | Sends SMS and makes calls                     |
 | Buzzer & LED          | Gives audio-visual feedback                   |
 
-## Component Comparison Table
+### Component Comparison Table
 
 | Component | Option 1 | Option 2 | Option 3 | Comparison Notes | **Recommended** |
 |-----------|----------|----------|----------|------------------|------------------|
