@@ -10,3 +10,5 @@ This project enhances rider safety by integrating sensors and communication modu
 - [How It Works](How-It-Works)
 - [Sensors and Components](Sensors-and-Components)
 - [Project Timeline](Project-Timeline)
+- [Mobile App Repository](https://github.com/suwasthi/NearAid)
+
