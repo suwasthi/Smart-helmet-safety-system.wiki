@@ -12,3 +12,7 @@ Block Diagram:
 
 <img width="786" height="481" alt="image" src="https://github.com/user-attachments/assets/9662f80e-7245-4ffc-ac18-00b8929e92a1" />
 
+Architecture Diagram:
+
+<img width="1155" height="602" alt="image" src="https://github.com/user-attachments/assets/86e0bdf5-fe6e-4144-989a-c19f5bce9fb1" />
+
