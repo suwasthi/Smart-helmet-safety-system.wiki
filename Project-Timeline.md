@@ -1,33 +1,36 @@
-## Weeks 1–2: Planning and Hardware Preparation ✅ (Completed)
+## Weeks 1–2: Planning and Hardware Preparation ✅ (Completed)  
+- Requirement analysis and literature review to understand existing solutions and finalize system objectives.  
+- Research, select, and order all necessary hardware modules (ESP32, alcohol sensor, crash sensor, SIM800L GSM, GPS module, etc.).  
 
-* Requirement analysis and literature review to understand existing solutions and finalize system objectives.
+---
 
-* Research, select, and order all necessary hardware modules (ESP32, alcohol sensor, crash sensor, SIM800L GSM, GPS module, etc.).
+## Weeks 3–4: Mobile App Development and Communication Setup ✅ (Completed)  
+- Design and prototype the mobile app interface for emergency alerts and hospital location access.  
+- Establish communication flow between app and ESP32.  
 
-## Weeks 3–4: Mobile App Development and Communication Setup ✅ (Completed)
+---
 
-* Design and prototype the mobile app interface for emergency alerts and hospital location access.
+## Weeks 5–7: Sensor Integration and Hardware Testing 🔄 (In Progress)  
+- Integrate and test the alcohol sensor with ESP32 for real-time detection.  
+- Calibrate and validate the crash detection sensor using test scenarios.  
+- Verify proper data transfer from sensors to ESP32.  
 
-## Weeks 5–8: Sensor Integration and Hardware Testing 🔄 (In Progress)
+---
 
-* Integrate and test the alcohol sensor with ESP32 for real-time detection.
+## Weeks 8–9: GSM Alerts and Ignition Control  
+- Integrate the SIM800L GSM module to send SMS alerts and call hospitals/emergency contacts.  
+- Implement ignition lock control when alcohol is detected.  
+- Test GSM reliability in real conditions.  
 
-* Calibrate the crash detection sensor using test scenarios.
+---
 
-## Weeks 9–10: GSM Alerts and Ignition Control
+## Weeks 10–11: Full System Integration and Debugging  
+- Combine all modules: sensors, GSM, GPS, ignition control, and mobile app into a single system.  
+- Perform integration testing and troubleshoot issues.  
+- Optimize for response time and accuracy.  
 
-* Integrate the SIM800L GSM module to automatically call a hospital and send SMS alerts to emergency contacts.
+---
 
-* Implement logic to disable vehicle ignition if alcohol is detected, enhancing rider safety.
-
-## Weeks 11–12: Full System Integration and Debugging
-
-* Combine all components: sensors, communication modules, control logic, and app interface into a single cohesive system.
-
-* Perform thorough testing, troubleshoot integration issues, and optimize performance.
-
-## Weeks 13–14: Final Testing and Documentation
-
-* Conduct real-world testing for system validation and reliability assessment.
-
-* Prepare complete project documentation, user guides, and final technical report.
+## Week 12: Final Testing and Documentation  
+- Conduct end-to-end real-world testing to validate performance and reliability.  
+- Prepare final project documentation, user manuals, and technical report.  
