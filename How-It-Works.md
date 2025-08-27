@@ -14,5 +14,6 @@ Block Diagram:
 
 Architecture Diagram:
 
-<img width="1200" height="512" alt="image" src="https://github.com/user-attachments/assets/da7dce0a-3085-4adc-8e8d-15f3524a3924" />
+<img width="1200" height="512" alt="image" src="https://github.com/user-attachments/assets/3150806a-8809-4801-b5ab-fcf5d68483b1" />
+
 
