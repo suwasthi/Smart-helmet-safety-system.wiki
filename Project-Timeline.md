@@ -10,7 +10,7 @@
 
 ---
 
-## Weeks 5–7: Sensor Integration and Hardware Testing 🔄 (In Progress)  
+## Weeks 5–7: Sensor Integration and Hardware Testing ✅ (Completed)   
 - Integrate and test the alcohol sensor with ESP32 for real-time detection.  
 - Calibrate and validate the crash detection sensor using test scenarios.  
 - Verify proper data transfer from sensors to ESP32.  
