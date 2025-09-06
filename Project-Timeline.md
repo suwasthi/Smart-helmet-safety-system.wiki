@@ -17,7 +17,7 @@
 
 ---
 
-## Weeks 8–9: GSM Alerts and Ignition Control  ( 🔄 In-Progress)
+## Weeks 8–9: GSM Alerts and Ignition Control  🔄 (In-Progress)
 - Integrate the SIM800L GSM module to send SMS alerts and call hospitals/emergency contacts.  
 - Implement ignition lock control when alcohol is detected.  
 - Test GSM reliability in real conditions.  
