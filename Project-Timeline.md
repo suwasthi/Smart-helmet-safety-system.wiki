@@ -1,7 +1,7 @@
 ## Weeks 1–2: Planning and Hardware Preparation ✅ (Completed)
 - Requirement analysis and literature review to understand existing solutions and finalize system objectives.  
 - Research, select, and order all necessary hardware modules (ESP32, alcohol sensor, crash sensor, SIM800L GSM, GPS module, etc.).
-- [Details](Weeks-1–2:-Planning-and-Hardware-Preparation)  
+- [Details](https://github.com/suwasthi/Smart-helmet-safety-system/wiki/Weeks%E2%80%901%E2%80%932:%E2%80%90Planning%E2%80%90and%E2%80%90Hardware%E2%80%90Preparation)  
 
 ---
 
