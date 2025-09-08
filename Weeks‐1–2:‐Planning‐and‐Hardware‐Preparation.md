@@ -1,5 +1,3 @@
-# Weeks 1–2: Planning and Hardware Preparation ✅ (Completed)
-
 ## Tasks Completed
 - Conducted **requirement analysis** to define system objectives, focusing on a helmet that detects crashes and alcohol usage and sends emergency alerts.
 - Performed **literature review** on existing smart helmet solutions, accelerometer-based crash detection, and Bluetooth/GSM communications.
