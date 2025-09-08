@@ -8,7 +8,7 @@
 ## Weeks 3–4: Mobile App Development and Communication Setup ✅ (Completed) 
 - Design and prototype the mobile app interface for emergency alerts and hospital location access.  
 - Establish communication flow between app and ESP32.  
-- [Details](Weeks-3–4:-Mobile-App-Development-and-Communication-Setup)
+- [Details](https://github.com/suwasthi/Smart-helmet-safety-system/wiki/Weeks%E2%80%903%E2%80%934:%E2%80%90Mobile%E2%80%90App%E2%80%90Development%E2%80%90and%E2%80%90Communication%E2%80%90Setup)
 
 ---
 
