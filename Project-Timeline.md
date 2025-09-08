@@ -16,7 +16,7 @@
 - Integrate and test the alcohol sensor with ESP32 for real-time detection.  
 - Calibrate and validate the crash detection sensor using test scenarios.  
 - Verify proper data transfer from sensors to ESP32.  
-- [Details](Weeks-5–7:-Sensor-Integration-and-Hardware-Testing)
+- [Details](https://github.com/suwasthi/Smart-helmet-safety-system/wiki/Weeks%E2%80%905%E2%80%937:%E2%80%90Sensor%E2%80%90Integration%E2%80%90and%E2%80%90Hardware%E2%80%90Testing)
 
 ---
 
@@ -31,12 +31,10 @@
 - Combine all modules: sensors, GSM, GPS and mobile app into a single system.  
 - Perform integration testing and troubleshoot issues.  
 - Optimize for response time and accuracy.  
-- [Details](Weeks-10–11:-Full-System-Integration-and-Debugging)
 
 ---
 
 ## Week 12: Final Testing and Documentation
 - Conduct end-to-end real-world testing to validate performance and reliability.  
 - Prepare final project documentation, user manuals, and technical report.  
-- [Details](Week-12:-Final-Testing-and-Documentation)
 
