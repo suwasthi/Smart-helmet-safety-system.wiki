@@ -24,7 +24,7 @@
 ---
 
 ## Weeks 10–11: Full System Integration and Debugging  
-- Combine all modules: sensors, GSM, GPS, ignition control, and mobile app into a single system.  
+- Combine all modules: sensors, GSM, GPS and mobile app into a single system.  
 - Perform integration testing and troubleshoot issues.  
 - Optimize for response time and accuracy.  
 
