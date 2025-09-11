@@ -18,7 +18,7 @@
 | Helmet still  | No crash       | No crash       | ✅ Pass |
 | Gentle shake  | No crash       | No crash       | ✅ Pass |
 | Soft drop     | No crash       | No crash       | ✅ Pass |
-| Hard drop     | Crash detected | Crash detected | 🔄 In Progress |
+| Hard drop     | Crash detected | Crash detected | ✅ Pass |
 | Run/Walk      | No crash       | No crash       | ✅ Pass |
 
 ### Notes
