@@ -20,21 +20,27 @@
 
 ---
 
-## Weeks 8–9: GSM Alerts and Ignition Control  🔄 (In-Progress)
-- Integrate the SIM800L GSM module to send SMS alerts and call hospitals/emergency contacts. 
-- Test GSM reliability in real conditions.  
-- [Details](Weeks-8–9:-GSM-Alerts-and-Ignition-Control)
+## Weeks 8–9: GSM Alerts 🔄 in-progress
+- Integrate SIM800L GSM module to send SMS alerts and call hospitals/emergency contacts.
+- Test GSM reliability in controlled conditions.
+- Prepare research paper.
 
 ---
 
-## Weeks 10–11: Full System Integration and Debugging
-- Combine all modules: sensors, GSM, GPS and mobile app into a single system.  
-- Perform integration testing and troubleshoot issues.  
-- Optimize for response time and accuracy.  
+## Week 10: Reed Switch Integration 
+-Integrate reed switch for helmet/ignition detection.
+- Test reed switch triggering and ensure accurate detection of helmet on/off or ignition state.
+- Connect reed switch events with GSM alerts (optional initial testing).
+
+---
+
+## Weeks 11: Full System Integration and Debugging
+- Combine all modules: sensors (including reed switch), GSM, GPS, and mobile app.
+- Perform integration testing and troubleshoot issues.
+- Optimize response time, accuracy, and reliability.
 
 ---
 
 ## Week 12: Final Testing and Documentation
-- Conduct end-to-end real-world testing to validate performance and reliability.  
-- Prepare final project documentation, user manuals, and technical report.  
-
+- Conduct end-to-end real-world testing to validate overall system performance.
+- Prepare final project documentation, user manuals, and technical report.
