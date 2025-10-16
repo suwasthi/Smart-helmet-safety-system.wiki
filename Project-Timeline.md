@@ -23,6 +23,7 @@
 ## Weeks 8–9: GSM Alerts ✅ (Completed)
 - Integrate SIM800L GSM module to send SMS alerts hospitals/emergency contacts.
 - Test GSM reliability in controlled conditions.
+- [Details](https://github.com/suwasthi/Smart-helmet-safety-system/wiki/Weeks%E2%80%908%E2%80%939:%E2%80%90Integrating-GSM-Communication)
 
 ---
 
