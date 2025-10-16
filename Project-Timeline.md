@@ -21,7 +21,7 @@
 ---
 
 ## Weeks 8–9: GSM Alerts ✅ (Completed)
-- Integrate SIM800L GSM module to send SMS alerts and call hospitals/emergency contacts.
+- Integrate SIM800L GSM module to send SMS alerts hospitals/emergency contacts.
 - Test GSM reliability in controlled conditions.
 
 ---
