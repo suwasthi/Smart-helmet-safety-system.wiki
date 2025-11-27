@@ -44,4 +44,4 @@
 ## Week 14: Final Testing and Documentation ✅ (Completed)
 - Conduct end-to-end real-world testing to validate overall system performance.
 - Prepare final project documentation, user manuals, and technical report.
-- [Download the file](../docs/myfile.pdf)
+- [Download the file](https://github.com/suwasthi/Smart-helmet-safety-system/blob/main/Smart-Helmet-with-Alcohol-Detection-and-Emergency-Alert-System.pdf)
