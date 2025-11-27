@@ -33,7 +33,7 @@
 
 ---
 
-## Weeks 11-13: Full System Integration and Debugging 🔄 (In Progress)
+## Weeks 11-13: Full System Integration and Debugging ✅ (Completed)
 - Combine all modules: sensors (including reed switch), GSM, GPS, and mobile app.
 - Perform integration testing and troubleshoot issues.
 - Optimize response time, accuracy, and reliability.
@@ -41,6 +41,7 @@
 
 ---
 
-## Week 14: Final Testing and Documentation
+## Week 14: Final Testing and Documentation ✅ (Completed)
 - Conduct end-to-end real-world testing to validate overall system performance.
 - Prepare final project documentation, user manuals, and technical report.
+- [Download the file](../docs/myfile.pdf)
