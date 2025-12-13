@@ -38,7 +38,7 @@
 - Perform integration testing and troubleshoot issues.
 - Optimize response time, accuracy, and reliability.
 - Prepare research paper.
-- [Details](https://github.com/suwasthi/Smart-helmet-safety-system/wiki/Weeks%E2%80%903%E2%80%934:%E2%80%90Mobile%E2%80%90App%E2%80%90Development%E2%80%90and%E2%80%90Communication%E2%80%90Setup)
+- [Details](https://github.com/suwasthi/Smart-helmet-safety-system/wiki/Weeks-11%E2%80%9313:-Full-System-Integration-And-Debugging)
 
 ---
 
